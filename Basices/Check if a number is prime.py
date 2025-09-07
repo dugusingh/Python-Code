@@ -9,4 +9,5 @@ def is_prime(n):
 
 # Example
 print(is_prime(7))   # True
-print(is_prime(12))  # False
+print(is_prime(12))  # Falseghgghj
+
